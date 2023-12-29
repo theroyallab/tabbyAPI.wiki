@@ -1,1 +1,5 @@
-Welcome to the tabbyAPI wiki!
+Welcome to TabbyAPI!
+
+This wiki aims to provide a place for documenting various aspects of this project.
+
+Not sure where to start? Check out the `Getting Started` page.
