@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This documentation is under construction. URLs may change at any time. Thanks!
+
 Welcome to TabbyAPI!
 
 This wiki aims to provide a place for documenting various aspects of this project.
